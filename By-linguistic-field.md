@@ -1,3 +1,3 @@
-[[phonetics]]
-[[phonology]]
-[[morphology]]
+* [[Phonetics]]
+* [[Phonology]]
+* [[Syntax]]
