@@ -28,4 +28,4 @@ df = pd.read_csv("indonesian.csv")
 sns_plot = sns.violinplot(x='vowel', y='f1', data=df, order=df.vowel.unique())
 ```
 
-[[https://github.com/simongonzalez/SummerScholarProject/blob/master/violin.png]]
+[[https://github.com/simongonzalez/SummerScholarProject/blob/master/output_images/violin.png]]
