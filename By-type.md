@@ -24,8 +24,8 @@ df = pd.read_csv("indonesian.csv")
 #seaborn
 #violin plots================================================================
 
-#order by name
-sns_plot = sns.violinplot(x='vowel', y='f1', data=df, order=df.vowel.unique())
+#order
+sns_plot = sns.violinplot(x='vowel', y='f1', data=df, order=["a", "e", "o", "u", "i"])
 ```
 
 [[https://github.com/simongonzalez/SummerScholarProject/blob/master/output_images/violin.png]]
